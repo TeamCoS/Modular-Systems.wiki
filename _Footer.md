@@ -1,1 +1,1 @@
-[Furnace][Ore][Storage][Enchanting]
+[[Furnace](https://github.com/TeamCoS/Modular-Systems/wiki/Furnace-System)][Ore][Storage][Enchanting]
