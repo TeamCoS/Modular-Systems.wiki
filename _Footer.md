@@ -1,1 +1,5 @@
-[[Furnace](https://github.com/TeamCoS/Modular-Systems/wiki/Furnace-System)][Ore][Storage][Enchanting]
+[[Furnace](http://github.com/TeamCoS/Modular-Systems/wiki/Furnace-System)]
+[[Ore](http://github.com/TeamCoS/Modular-Systems/wiki/Ore-Processing-System)]
+[[Storage](http://github.com/TeamCoS/Modular-Systems/wiki/Storage-System)]
+[[Enchanting](http://github.com/TeamCoS/Modular-Systems/wiki/Enchanting-System)]
+[[Configuration](http://github.com/TeamCoS/Modular-Systems/wiki/Configuration)]
