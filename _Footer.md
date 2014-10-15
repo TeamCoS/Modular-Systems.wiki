@@ -1,1 +1,1 @@
-[Intro][Furnace][Ore][Storage][Enchanting]
+[Furnace][Ore][Storage][Enchanting]
