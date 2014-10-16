@@ -26,7 +26,7 @@ Enhancement blocks:
 <hr>
 ## Enchanting with the Enchantment Alter
 
-![Enchanting with the Enchantment Alter](http://i.imgur.com/0HJNs5m.png)<br>
+![Enchanting with the Enchantment Alter](http://i.imgur.com/9MpkruV.png)<br>
 
 Enchanting an item is straight forward. Only enchantments applicable to the item placed in the system will be displayed. **Displayed on the top left side of the interface you will see total levels of experience (top) and the amount of points left (bottom) to spend**. 
 
