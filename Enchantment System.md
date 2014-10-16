@@ -5,11 +5,11 @@ Modular Enchantment System removes the randomness from vanilla enchanting and al
 <hr>
 # Getting Started
 
-To use the Enchantment System, you will need to craft the Modular Enchantment Alter. Once you have the Enchantment Altar placed, you can surround it with any block that will enhance it (books, skulls, etc). The next step will be to stock it with the enchantments you would like to use. Only enchantments stored in the system will be available for enchanting items through the enchantment system.
+To use the Enchantment System, you will need to craft the Modular Enchantment Alter. Once you have the Enchantment Alter placed, you can surround it with any block that will enhance it (books, skulls, etc). The next step will be to stock it with the enchantments you would like to use. Only enchantments stored in the system will be available for enchanting items through the enchantment system.
 
 <hr>
-## Modular Enchantment Altar
-![Enchantment Altar](http://i.imgur.com/A9ZVyP9.png)
+## Modular Enchantment Alter
+![Enchantment Alter](http://i.imgur.com/A9ZVyP9.png)
 
 Enhancement blocks:
 * **Bookcases** will give you more points to spend while enchanting. Each point is the equivalent of one level of enchantment. Each bookcase gives you one point. This will also work for modded blocks that increase enchanting for the enchanting table
