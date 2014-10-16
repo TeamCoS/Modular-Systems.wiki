@@ -30,4 +30,17 @@ Processing Ore with the system is similar to using the Furnace system, in that y
 ## Expansions
 
 ### **Ore Processing IO Expansion**
-![Ore Processing IO Expansion](http://i.imgur.com/mZnaFdb.png)
+
+![Ore Processing IO Recipe](http://i.imgur.com/mZnaFdb.png)
+
+<br><br>
+
+![Ore Processing IO Expansion](http://i.imgur.com/lOLQ40Z.png)
+
+The IO expansion allows you to use it as an input/output block for the system. **Shift-Right Click** with an **empty hand** the IO expansion block to toggle through the modes.
+
+Modes: 
+- **Output:** All dusts will be output to this block
+- **Fuel:** Items (Solid Fuels) fed into this block will be placed into the fuel slot
+- **Input:** Items (Ores) fed into this block will be placed into the input slot
+
