@@ -1,3 +1,4 @@
+[[Home](http://github.com/TeamCoS/Modular-Systems/wiki)]
 [[Furnace](http://github.com/TeamCoS/Modular-Systems/wiki/Furnace-System)]
 [[Ore](http://github.com/TeamCoS/Modular-Systems/wiki/Ore-Processing-System)]
 [[Storage](http://github.com/TeamCoS/Modular-Systems/wiki/Storage-System)]
