@@ -8,15 +8,14 @@
 <hr><br><br>
 # Getting Started
 
-To use the Ore Processing System, you will need to craft the Modular Ore Processing Core.
+To craft a Modular Ore Processing System, first craft a **Modular Ore Processing Core**
 
 ![Ore Processing Core Recipe](http://i.imgur.com/pe7IEdk.png)
 <br><br>
 
-Now take the Modular Ore Processing Core and use it to form a proper [Cuboid](http://github.com/TeamCoS/Modular-Systems/wiki/Cuboid/) like this:
+Now take the **Modular Ore Processing Core** and use it to form a proper [Cuboid](http://github.com/TeamCoS/Modular-Systems/wiki/Cuboid/) like this:
 
 ![Ore Processing Cuboid](http://i.imgur.com/f80oqGw.png)
-
 <hr><br><br>
 
 ## Using the Ore Processing System
@@ -24,7 +23,6 @@ Now take the Modular Ore Processing Core and use it to form a proper [Cuboid](ht
 Processing Ore with the system is similar to using the Furnace system, in that you provide it with solid fuel to power the system, and then any ore as an input to crush. The system will output two (2) dusts for every one ore block supplied.
 
 ![Using the Ore Processing System](http://i.imgur.com/NYE1ADo.png)
-
 <hr><br><br>
 
 ## Expansions
@@ -37,7 +35,7 @@ Processing Ore with the system is similar to using the Furnace system, in that y
 
 ![Ore Processing IO Expansion](http://i.imgur.com/lOLQ40Z.png)
 
-The IO expansion allows you to use it as an input/output block for the system. **Shift-Right Click** with an **empty hand** the IO expansion block to toggle through the modes.
+The IO expansion allows you to use it as an input/output block for the system. **Shift-Right Click** the IO expansion block with an **empty hand** to toggle through the modes.
 
 Modes: 
 - **Output:** All dusts will be output to this block
