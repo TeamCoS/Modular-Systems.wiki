@@ -8,8 +8,12 @@ Modular Systems implements multi-block ([Cuboid](http://github.com/TeamCoS/Modul
 - [Storage](http://github.com/TeamCoS/Modular-Systems/wiki/Storage-System)
 - [Enchanting](http://github.com/TeamCoS/Modular-Systems/wiki/Enchantment-System)
 
-**Developers** can add their own systems using the [API](http://github.com/TeamCoS/Modular-Systems/wiki/API). Interested in joining the team? [Apply here](https://docs.google.com/forms/d/1e_6fONFjO4CZMkJCOr9Dj4-x_o50U1oO0F9VcpjEKg0/viewform?usp=send_form)!
+**Developers** can add their own systems using the [API](http://github.com/TeamCoS/Modular-Systems/wiki/API). Or are you interested in joining the team? [Apply here](https://docs.google.com/forms/d/1e_6fONFjO4CZMkJCOr9Dj4-x_o50U1oO0F9VcpjEKg0/viewform?usp=send_form)!
 <br><hr>
+
+### Got a Question? Check our [Frequently Asked Questions](http://github.com/TeamCoS/Modular-Systems/wiki/FAQ/)
+<br><hr>
+
 **Links:**
 * [Minecraft Forums](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1291862-modular-systems-formally-modular-furnace) - We encourage you to come join in on General discussion of the mod and leave feedback about it!
 * [Curse](http://www.curse.com/mc-mods/minecraft/modular-systems) - Downloads are hosted on Curse
