@@ -1,6 +1,6 @@
 ![Modular Furnace System](http://i.imgur.com/uhJD2SV.png)
 
-### Modular Furnace implements a Furnace it's various expansions using the [Cuboid](http://github.com/TeamCoS/Modular-Systems/wiki/Cuboid/) construction method. In a nut shell it expands upon the vanilla Minecraft furnace functionality with upgradable cooking/smelting speed, fuel efficiency, and multiplicative input/out per operation. It's a Furnace 2.0 essentially!
+### Modular Furnace implements a Furnace with various expansions using the [Cuboid](http://github.com/TeamCoS/Modular-Systems/wiki/Cuboid/) construction method. In a nut shell it expands upon the vanilla Minecraft furnace functionality with upgradable cooking/smelting speed, fuel efficiency, and multiplicative input/out per operation. It's a Furnace 2.0 essentially!
 
 <hr><br><br>
 # Getting Started
