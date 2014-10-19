@@ -41,6 +41,8 @@ Each **Capacity Expansion* adds an additional **11** slots of storage to the Sto
 ### Modular Storage Crafting Expansion
 ![Crafting Expansion Recipe](http://i.imgur.com/Zwx4bQw.png)
 
+![Crafting Expansion Block](http://i.imgur.com/l9Bj1rc.png)
+
 ![Crafting Expansion GUI](http://i.imgur.com/yas2ljC.png)
 
 **Crafting Expansion** adds a crafting grid to the Storage System interface. 
@@ -51,7 +53,7 @@ Each **Capacity Expansion* adds an additional **11** slots of storage to the Sto
 
 ![Armour Expansion GUI](http://i.imgur.com/YGSvGb5.png)
 
-**Armour Expansion** adds access to Player Equipment slots to the Storage System interface for quick access to player worn equipment
+**Armour Expansion** adds access to Player Equipment slots via the Storage System interface for quick access to player worn equipment
 <hr><br><br>
 
 ### Modular Storage Sorting Expansion
@@ -61,3 +63,35 @@ Each **Capacity Expansion* adds an additional **11** slots of storage to the Sto
 ![Sorting Expansion Block](http://i.imgur.com/hXvCg9L.png)
 
 ![Sorting Expansion GUI](http://i.imgur.com/LGqe9WL.png)
+
+**Sorting Expansion** adds two (2) sorting buttons to the Storage System interface
+
+Sorting Options:
+- **[I]** Sort by Index
+- **[A]** Sort Alphabetically
+
+<hr><br><br>
+
+### Modular Storage Hopping Expansion
+
+![Hopping Expansion Recipe](http://i.imgur.com/GJlCChE.png)
+
+![Hopping Expansion Block](http://i.imgur.com/eQZgQeu.png)
+
+**Hopping Expansion** acts like a vacuum and will pull items on the ground within a **two** (2) block range into the Storage System.
+<hr><br>
+
+### Modular Storage Smashing Expansion
+
+![Smashing Expansion Recipe](http://i.imgur.com/zmyoZrm.png)
+
+![Smashing Expansion Block](http://i.imgur.com/H1Bxfp0.png)
+
+**Smashing Expansion** will break any block in front of it's smashing side. To change it's smashing side, **Shift Right-Click with an empty hand** on the side to designate. 
+
+This expansion works well with the **Hopping Expansion**, for example farming Sugarcane:
+
+![Sugarcane Farm](http://i.imgur.com/S1VuCSX.png)
+
+
+
