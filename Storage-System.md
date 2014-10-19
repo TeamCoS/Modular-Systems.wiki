@@ -15,11 +15,49 @@ To craft a Modular Storage System, start with crafting a **Modular Storage Core*
 
 ![Modular Storage Core](http://i.imgur.com/f2CevG2.png)
 
-The core can used by itself like a chest. However, the versatility comes from it's expansions.
+The core can used by itself like a chest. However, the versatility comes from it's expansions placed adjacent to the core.
 
 <hr><br><br>
 
 ## Expansions
 
-TBC tonight. -- Bawlz
+### Modular Storage Basic Expansion
 
+![Basic Expansion Recipe](http://i.imgur.com/rIIZOOA.png)
+
+![Basic Expansion Block](http://i.imgur.com/mmR8dil.png)
+
+**Basic Expansion** is a crafting ingredient used in all the Storage Expansions. However, it's got a purpose on it's own. There is a limit to how much storage can be expanded into a single Storage System. Using the **Basic Expansion** block you can still **Right-Click** it to access the system it's connected to. This allows for using it as a connector across large areas (i.e. Farm away from house, Storage System inside house) without the material cost of other expansions.
+<hr><br><br>
+
+### Modular Storage Capacity Expansion
+![Capacity Expansion Recipe](http://i.imgur.com/0x0KfEW.png)
+
+![Capacity Expansion Block](http://i.imgur.com/wBq4X6t.png)
+
+Each **Capacity Expansion* adds an additional **11** slots of storage to the Storage System
+<hr><br><br>
+
+### Modular Storage Crafting Expansion
+![Crafting Expansion Recipe](http://i.imgur.com/Zwx4bQw.png)
+
+![Crafting Expansion GUI](http://i.imgur.com/yas2ljC.png)
+
+**Crafting Expansion** adds a crafting grid to the Storage System interface. 
+<hr><br><br>
+
+### Modular Storage Armour Expansion
+![Armour Expansion Recipe](http://i.imgur.com/4nCYzV7.png)
+
+![Armour Expansion GUI](http://i.imgur.com/YGSvGb5.png)
+
+**Armour Expansion** adds access to Player Equipment slots to the Storage System interface for quick access to player worn equipment
+<hr><br><br>
+
+### Modular Storage Sorting Expansion
+
+![Sorting Expansion Recipe](http://i.imgur.com/39resFL.png)
+
+![Sorting Expansion Block](http://i.imgur.com/hXvCg9L.png)
+
+![Sorting Expansion GUI](http://i.imgur.com/LGqe9WL.png)
