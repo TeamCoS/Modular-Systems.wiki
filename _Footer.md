@@ -8,4 +8,6 @@ Systems:
 [[FAQ](http://github.com/TeamCoS/Modular-Systems/wiki/FAQ)]&nbsp;&nbsp;
 [[Configuration](http://github.com/TeamCoS/Modular-Systems/wiki/Configuration)]&nbsp;&nbsp;
 [[API](http://github.com/TeamCoS/Modular-Systems/wiki/API)]&nbsp;&nbsp;
+[[Changelog](http://github.com/TeamCoS/Modular-Systems/wiki/Changelog)]&nbsp;&nbsp;
 [[Cuboid](http://github.com/TeamCoS/Modular-Systems/wiki/Cuboid)]&nbsp;&nbsp;
+
