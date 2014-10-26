@@ -20,5 +20,22 @@ Pictured above is the standard 3x3x3 (minimum size) Cuboid. You can form any siz
 
 ## Blocks that enhance Cuboids
 
-- **TBD, Work in progrss**
+### Overworld
+- Coal
+- Redstone
+- Gold
+- Iron
+- Diamond
+- Lapis
+- Quartz
+- Brick
+- Sandstone (Smooth, Chiseled, etc) 
+- Stone     (Cobble, Chiseled, etc)
 
+### The Nether
+- Netherrack	
+- NetherBrick
+- Soulsand
+- Quartz
+
+By default these are the blocks and materials attributed by the mod. You can change default values or even add to the list by [modifying blockValues.xml](http://github.com/TeamCoS/Modular-Systems/wiki/Configuration)
