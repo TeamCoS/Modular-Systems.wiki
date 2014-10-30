@@ -2,7 +2,17 @@ Changelog
 
 ### 1.7.10 | 1.6
 
-Work in progress..
+1.60
+
+- Added: First implementations of an API
+- Added: Notifications (Achievement style alerts for various things)
+- Added: blockValues.xml allows for configuring/defining blocks & materials and their attribue values
+- Changed: IO Expansion now universally works for all Cuboid systems
+
+- Fixed: Cobblestone not being able to stack in the Ore Processing system
+- Fixed: Balancing of various block attribute values
+- Fixed: Many (potential) bugs with the API refactoring
+
 
 ### 1.7.10 | 1.5
 
