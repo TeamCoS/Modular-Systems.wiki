@@ -1,5 +1,12 @@
 ### 1.7.10 | 1.6
 
+1.7
+
+-Added Tanks
+-Added liquid fuel support, place a tank into a cuboid
+-Config changes, please delete blockValues.xml in your config folder or modify it to the new system
+-Press 'N' to configure where notifications display
+
 1.60
 
 - Added: First implementations of an API
