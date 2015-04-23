@@ -18,3 +18,6 @@ This is simply your max value. The equations can quickly outrun values you were 
 Same as ceiling but the lower bound. Use these two together to define the area you want to use.
 
 [Example Configuration](http://pastebin.com/b2EiSKkT)
+
+###Video Information
+[!["Click to Watch"](http://img.youtube.com/vi/ZreKydzSPDk/0.jpg)](http://www.youtube.com/watch?v=ZreKydzSPDk)
