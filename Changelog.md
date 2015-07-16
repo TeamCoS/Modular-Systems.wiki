@@ -1,3 +1,16 @@
+### 1.7.10 | 2.0
+* Changed Everything
+* All old code is gone, rewritten from scratch
+* Fixed all existing bugs from old version
+* Improved efficiency
+* Added Bookshelf API requirement
+* Added furnace and ore processor
+* Added version checker
+* Made structures require a fuel bank: RF, liquid, or solids
+* Added new render to dummies
+* Added tabs
+* Added priority to fuel banks
+
 ### 1.7.10 | 1.6
 1.7.3
 * Fix crash with storage system
