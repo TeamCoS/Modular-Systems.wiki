@@ -1,4 +1,7 @@
-### 1.7.10 | 2.0
+### 1.7.10 | 2.1
+* Many bug fixes
+
+2.0
 * Changed Everything
 * All old code is gone, rewritten from scratch
 * Fixed all existing bugs from old version
