@@ -1,4 +1,4 @@
-### 1.7.10 | 2.1
+### 1.7.10 | 2.1.2
 * Many bug fixes
 * Fixed bonemeal dupe bug
 * Added NEI support for block values
