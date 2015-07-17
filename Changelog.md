@@ -1,5 +1,9 @@
 ### 1.7.10 | 2.1
 * Many bug fixes
+* Fixed bonemeal dupe bug
+* Added NEI support for block values
+* Added IC2 power block
+* Added more values for vanilla blocks, please delete your existing values in the config folder
 
 2.0
 * Changed Everything
