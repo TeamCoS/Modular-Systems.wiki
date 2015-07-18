@@ -1,4 +1,9 @@
-### 1.7.10 | 2.1.2
+### 1.7.10 | 2.1.3
+* Many Bug Fixes
+* New Crusher Texture
+* Started Work on Generator Multiblock (WIP)
+
+2.1.2
 * Many bug fixes
 * Fixed bonemeal dupe bug
 * Added NEI support for block values
