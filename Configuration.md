@@ -10,33 +10,32 @@ Here is what that GUI will look like:
 ![Block Values Config Screen](http://i.imgur.com/hpkLuj3.png)
 
 
-###1: Title
+###<span style="color:red">**1**: Title</span>
 The title will display what block you are currently editing along with what function. This will help you make sure you're configuring the right function
 
-###2: Graph
+###<span style="color:orange">**2**: Graph</span>
 This is the main attraction. This graph will display the current function that you have entered. On the Y-Axis, that is the return from the function. The floor and ceiling make up the ends of the axis. The X-Axis is how many block would be in the structure. The end value is how many you need to reach the floor or ceiling. Any more than that and the value will not change. So using the image above as an example, at 100 blocks the iron block will return 100. The meaning of the return values will be explain below as each function used them differently. This graph is your biggest tool to visualize how your values change the function. The light grey bar is the 0 of the Y-Axis and the black line is the equation.
 
 Written below the graph is the function the values are filling in, this will also apply for section 4
-* m1: This is the scale factor numerator. This will be divided by m2 and then used to scale the graph larger or smaller
-* m2: This is the scale factor denominator. This along with m1 give you many options for scaling the graph. DO NOT USE ZERO FOR THIS VALUE
-* t: This is the X Offset value. A positive value will shift the entire function to the left and vice versa
-* p: This is the power of the function. 1 will be linear, 2 quadratic and so on. This gives you more options to the shape of the function. If you want a value to give diminishing or greater returns as the numbers increase, this is a good place to start
-* b: This is the Y Offset. A positive value will shift the entire function up and vice versa
-* c: This is the ceiling of the function. No matter how many blocks are in the structure, once this value is reached the return will not increase
-* f: This is the floor of the function. This is the same as the ceiling but in reverse
+* _m1_: This is the scale factor numerator. This will be divided by m2 and then used to scale the graph larger or smaller
+* _m2_: This is the scale factor denominator. This along with m1 give you many options for scaling the graph. DO NOT USE ZERO FOR THIS VALUE
+* _t_: This is the X Offset value. A positive value will shift the entire function to the left and vice versa
+* _p_: This is the power of the function. 1 will be linear, 2 quadratic and so on. This gives you more options to the shape of the function. If you want a value to give diminishing or greater returns as the numbers increase, this is a good place to start
+* _b_: This is the Y Offset. A positive value will shift the entire function up and vice versa
+* _c_: This is the ceiling of the function. No matter how many blocks are in the structure, once this value is reached the return will not increase
+* _f_: This is the floor of the function. This is the same as the ceiling but in reverse
 
-###3: Control
+###<span style="color:yellow">**3**: Control</span>
 Here are the buttons to switch what function you are working on. The save button will send a packet to all client to update their values if you are on a server. The functions will save live if you're on a single player world, but it doesn't hurt to press save. If you hold the left shift button, the save will turn into a delete button. This will remove the current block from the registry and delete all functions associated with it.
 
-###4: Value Input
+###<span style="color:green">**4**: Value Input</span>
 See number 2 above to see what the values mean.
 Here you can edit the values of the function. It will update the graph as you enter them. The buttons will move the value by one. If you have entered an invalid value into the field, it will turn red. Please don't try to save when the text is red.
 
-###5: Block slot
+###<span style="color:blue">**5**: Block slot</span>
 Place the block you want to edit here. The GUI will hold the block while you edit. When you close the GUI, it will try to put that block back into your inventory but if there is no space it will just drop in the world. 
 
-
-
+<br>
 
 #Functions 
 So now that we've been over how to change the values, let me explain what each function means and how to best use them. Remember, the best way to see how the values work is just to try them out and see.
