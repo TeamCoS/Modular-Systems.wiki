@@ -10,10 +10,10 @@ Here is what that GUI will look like:
 ![Block Values Config Screen](http://i.imgur.com/hpkLuj3.png)
 
 
-###<span style="color:red">**1**: Title</span>
+###**1**: Title (Red)
 The title will display what block you are currently editing along with what function. This will help you make sure you're configuring the right function
 
-###<span style="color:orange">**2**: Graph</span>
+###**2**: Graph (Orange)
 This is the main attraction. This graph will display the current function that you have entered. On the Y-Axis, that is the return from the function. The floor and ceiling make up the ends of the axis. The X-Axis is how many block would be in the structure. The end value is how many you need to reach the floor or ceiling. Any more than that and the value will not change. So using the image above as an example, at 100 blocks the iron block will return 100. The meaning of the return values will be explain below as each function used them differently. This graph is your biggest tool to visualize how your values change the function. The light grey bar is the 0 of the Y-Axis and the black line is the equation.
 
 Written below the graph is the function the values are filling in, this will also apply for section 4
@@ -25,16 +25,17 @@ Written below the graph is the function the values are filling in, this will als
 * _c_: This is the ceiling of the function. No matter how many blocks are in the structure, once this value is reached the return will not increase
 * _f_: This is the floor of the function. This is the same as the ceiling but in reverse
 
-###<span style="color:yellow">**3**: Control</span>
+###**3**: Control (Yellow)
 Here are the buttons to switch what function you are working on. The save button will send a packet to all client to update their values if you are on a server. The functions will save live if you're on a single player world, but it doesn't hurt to press save. If you hold the left shift button, the save will turn into a delete button. This will remove the current block from the registry and delete all functions associated with it.
 
-###<span style="color:green">**4**: Value Input</span>
+###**4**: Value Input (Green)
 See number 2 above to see what the values mean.
 Here you can edit the values of the function. It will update the graph as you enter them. The buttons will move the value by one. If you have entered an invalid value into the field, it will turn red. Please don't try to save when the text is red.
 
-###<span style="color:blue">**5**: Block slot</span>
+###**5**: Block slot (Blue)
 Place the block you want to edit here. The GUI will hold the block while you edit. When you close the GUI, it will try to put that block back into your inventory but if there is no space it will just drop in the world. 
 
+<br>
 <br>
 
 #Functions 
