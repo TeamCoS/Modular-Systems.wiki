@@ -11,4 +11,5 @@ By shift right clicking with an empty hand, you can open the GUI and enable and 
 * Import will accept items
 * Export will remove items
 * Auto will automatically import and/or export based on your configuration. With this enabled, it will pull from adjacent inventories like chests.
+
 ![The I/O configuration screen](http://i.imgur.com/UUL5J3U.png)
