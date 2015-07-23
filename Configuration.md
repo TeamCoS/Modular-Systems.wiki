@@ -1,4 +1,3 @@
-#Configuration
 
 ##How it works
 The idea behind the configuration of block values has changed from the past versions. The concept behind the block values revolves around one function that you fill in. When a structure is formed, it will count the total amount of each type of block. If you had 10 stone in the structure, 10 will be passed into the function assigned to that block. There are three functions for each block: speed, efficiency, and multiplicity. I'll explain how to use each later but for now know they effect those values in the completed structure.
