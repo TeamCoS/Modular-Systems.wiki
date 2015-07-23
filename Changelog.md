@@ -1,4 +1,7 @@
 #1.7.10
+###2.1.5
+* Added a recipe for the Mana Power Bank. Opps...
+
 ###2.1.4
 * **All Inventories must be broken before update and replaced. Includes cores, fuel banks, anything**
 * **Please delete the config directory. Major changes have been made (sorry)**
