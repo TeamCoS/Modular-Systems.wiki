@@ -1,7 +1,7 @@
 ### 1.7.10
 #2.1.4
-* ### All Inventories must be broken before update and replaced. Includes cores, fuel banks, anything
-* ## Please delete the config directory. Major changes have been made (sorry)
+* **All Inventories must be broken before update and replaced. Includes cores, fuel banks, anything**
+* **Please delete the config directory. Major changes have been made (sorry)**
 * Requires Bookshelf 1.1.2
 * Fixed Information tab not displaying correctly on first build/rebuild
 * Fixed issue with inventory being ejected when structure is broken
