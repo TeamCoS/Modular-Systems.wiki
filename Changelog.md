@@ -1,16 +1,40 @@
-### 1.7.10 | 2.1.3
+### 1.7.10
+#2.1.4
+* ### All Inventories must be broken before update and replaced. Includes cores, fuel banks, anything
+* ## Please delete the config directory. Major changes have been made (sorry)
+* Requires Bookshelf 1.1.2
+* Fixed Information tab not displaying correctly on first build/rebuild
+* Fixed issue with inventory being ejected when structure is broken
+* Fixed some graphs not rendering in NEI
+* Fixed fluid bank desync
+* Fixed issue with not allowing torches etc on blocks
+* Fixed lighting issue with fuel banks
+* Fixed NEI backgrounds
+* Fixed Waila showing RF tanks on blocks that don't have them
+* Fixed blockValues and Crusher recipes not syncing to server versions
+* Changed NEI block values to cycle blocks when ignoring meta
+* Changed the information tab to display net change in efficiency ticks
+* Changed liquid banks to just use the liquid as apposed to sync with an RF storage
+* Changed Solid banks to consume the items, not hold a buffer
+* Added a config option to disable individual systems
+* Added gold and iron dust if none are present (for those without many mods)
+* Added Botania Mana fuel bank for all you botanists 
+* Added gravel to flint and certus quartz to dust recipes in the crusher
+* Added redstone control to I/O ports. Disables the block from doing anything when powered
+
+#2.1.3
 * Many Bug Fixes
 * New Crusher Texture
 * Started Work on Generator Multiblock (WIP)
 
-2.1.2
+#2.1.2
 * Many bug fixes
 * Fixed bonemeal dupe bug
 * Added NEI support for block values
 * Added IC2 power block
 * Added more values for vanilla blocks, please delete your existing values in the config folder
 
-2.0
+#2.0
 * Changed Everything
 * All old code is gone, rewritten from scratch
 * Fixed all existing bugs from old version
@@ -22,41 +46,3 @@
 * Added new render to dummies
 * Added tabs
 * Added priority to fuel banks
-
-### 1.7.10 | 1.6
-1.7.3
-* Fix crash with storage system
-* Tank improvements
-
-1.7
-
-- Added Tanks
-- Added liquid fuel support, place a tank into a cuboid
-- Config changes, please delete blockValues.xml in your config folder or modify it to the new system
-- Press 'N' to configure where notifications display
-
-1.60
-
-- Added: First implementations of an API
-- Added: Notifications (Achievement style alerts for various things)
-- Added: blockValues.xml allows for configuring/defining blocks & materials and their attribue values
-- Changed: IO Expansion now universally works for all Cuboid systems
-
-- Fixed: Cobblestone not being able to stack in the Ore Processing system
-- Fixed: Balancing of various block attribute values
-- Fixed: Many (potential) bugs with the API refactoring
-
-
-### 1.7.10 | 1.5
-
-1.53
-- Bugfixes
-
-1.51
-- Hot fix for ticking tiles
-
-1.5
-- Ore Processing
-- Storage expansions now act nicely and can be connected and disconnected
-- NEI integration
-- Tons of bug fixes
