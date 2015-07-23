@@ -37,6 +37,7 @@ Here you can edit the values of the function. It will update the graph as you en
 Place the block you want to edit here. The GUI will hold the block while you edit. When you close the GUI, it will try to put that block back into your inventory but if there is no space it will just drop in the world. 
 
 
+#Functions 
 So now that we've been over how to change the values, let me explain what each function means and how to best use them. Remember, the best way to see how the values work is just to try them out and see.
 
 ##Speed
