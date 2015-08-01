@@ -23,7 +23,7 @@
 * Added more rendering to banks/outputs
 * Changed config so disabling systems just removes crafting
 * Changed power banks to open even when not formed
-* Changed multiplicity to burn X amount of fuel for cycles, so 2x multiplicity will burn twice as much fuel
+* Changed multiplicity reduce efficiency, divides efficiency by multiplicity 
 * Changed generator to consume 100 mb at a time
 * Changed fuel provider numbers to a standard number
 * Fixed tab rendering glitches 
