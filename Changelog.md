@@ -22,6 +22,7 @@
 * Added current output to generator tab
 * Added more rendering to banks/outputs
 * Changed config so disabling systems just removes crafting
+* Changed crusher crafting recipe to require a piston
 * Changed power banks to open even when not formed
 * Changed multiplicity reduce efficiency, divides efficiency by multiplicity 
 * Changed generator to consume 100 mb at a time
