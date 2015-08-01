@@ -1,4 +1,35 @@
 #1.7.10
+###2.2.0
+**You must delete the config directory again. Sorry**
+* Added achievements
+* Added redstone input and output blocks. Useable in all cores
+* Added storage system
+* Added storage capacity expansion
+* Added storage smashing expansion
+* Added storage hopping expansion
+* Added storage crafting expansion
+* Added storage sorting expansion
+* Added storage searching expansion
+* Added storage io expansion
+* Added storage security expansion
+* Added generator 
+* Added RF output (for use in generator)
+* Added EU output (for use in generator)
+* Added config for crusher recipes 
+* Added tooltips
+* Added more Waila heads
+* Added NEI shift click recipe support to storage system crafting
+* Added current output to generator tab
+* Added more rendering to banks/outputs
+* Changed config so disabling systems just removes crafting
+* Changed power banks to open even when not formed
+* Changed multiplicity to burn X amount of fuel for cycles, so 2x multiplicity will burn twice as much fuel
+* Changed generator to consume 100 mb at a time
+* Changed fuel provider numbers to a standard number
+* Fixed tab rendering glitches 
+* Fixed banks and outputs being in the same generator (converting RF to RF)
+* Fixed generator active state
+
 ###2.1.5
 * Added a recipe for the Mana Power Bank. Opps...
 
