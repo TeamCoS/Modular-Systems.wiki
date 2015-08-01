@@ -26,6 +26,7 @@
 * Changed multiplicity reduce efficiency, divides efficiency by multiplicity 
 * Changed generator to consume 100 mb at a time
 * Changed fuel provider numbers to a standard number
+* Attempted to balance block values further
 * Fixed tab rendering glitches 
 * Fixed banks and outputs being in the same generator (converting RF to RF)
 * Fixed generator active state
