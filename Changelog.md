@@ -1,4 +1,9 @@
 #1.7.10
+###2.2.1
+* Fixed blocks opening when not formed
+* Fixed banks not removing tile entities
+* Fixed crash with no IC2 installed
+
 ###2.2.0
 **You must delete the config directory again. Sorry**
 * Added achievements
